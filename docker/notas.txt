@@ -1,0 +1,15 @@
+Docker ps ativos - Lista todos os containers
+docker ps -a - lista todos os containers(ativos e inativos)
+docker run -it - executa no interativo. exemplo docker run -it ubuntu:latest bash(comando que será executado no container)
+
+Parâmetros  
+ -i: modo interativo (abre o stdin da entrada de dados no terminal)
+ -t: nos permite dar comandos no terminal.
+
+
+As vezes precisamos fazer um bindport para deixar a entre a porta do sistema para a porta do container.
+
+docker run -p: número da porta nginx (faz um port biding entre o sistema operacional e a porta do container.)
+
+docker rm (id do container) - remove o container
+docker rmi (id da imagem) - remove a imagem 
